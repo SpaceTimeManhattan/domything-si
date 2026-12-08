@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">DoMyThing.si mark</title>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#c47a2e"/>
+      <stop offset="1" stop-color="#f3c078"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3c078"/>
+      <stop offset="1" stop-color="#c47a2e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#101217" stroke="url(#ring)" stroke-width="2.25"/>
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#e09a4a" stroke-width="0.6" opacity="0.45"/>
+  <rect x="15" y="35" width="9" height="13" rx="1.8" fill="#8b93a1"/>
+  <rect x="27.5" y="26" width="9" height="22" rx="1.8" fill="#e09a4a"/>
+  <rect x="40" y="17.5" width="9" height="30.5" rx="1.8" fill="url(#bar)"/>
+  <path fill="#6ed8bf" d="M44.5 9.2l1.05 3.35 3.5.18-2.72 2.2.9 3.4-2.73-2.05-2.73 2.05.9-3.4-2.72-2.2 3.5-.18z"/>
+</svg>
